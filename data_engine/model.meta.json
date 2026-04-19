@@ -1,0 +1,14 @@
+{
+  "trained_at": "2026-04-11T16:31:19.139989+00:00",
+  "n_samples_trained": 500,
+  "feature_columns": [
+    "login_hour",
+    "files_accessed",
+    "data_download_mb",
+    "device_change",
+    "ip_change"
+  ],
+  "contamination": 0.1,
+  "n_estimators": 100,
+  "random_state": 42
+}
